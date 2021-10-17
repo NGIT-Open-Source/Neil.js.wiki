@@ -26,3 +26,13 @@ Python code sample:
 **Finally, send your code, Neil.js will reply with output almost instantly!**
 
 ![Output](https://github.com/prithvi2k2/assets/blob/main/output.png)
+
+***
+Currently available languages:
+1. C
+2. C++
+3. Java
+4. JavaScript (Node)
+5. Python
+6. SQL (Sqlite)
+7. TypeScript
