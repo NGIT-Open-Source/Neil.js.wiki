@@ -1,1 +1,0 @@
-[Source code](https://github.com/NGIT-Open-Source/Neil.js/blob/main/commands/run.js) for `/run`
