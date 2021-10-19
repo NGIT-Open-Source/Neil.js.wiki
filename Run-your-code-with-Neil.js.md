@@ -1,4 +1,5 @@
-**1.** First things first, this command needs to be triggered by typing `/run` in the message box. Not only this but all Neil.js commands are slash commands, i.e, they can be triggered by a forward slash `/`
+## Usage
+**1.** This command needs to be triggered by typing `/run` in the message box. Not only this but all Neil.js commands are slash commands, i.e, they can be triggered by a forward slash `/`
 
 ![Trigger /run](https://github.com/prithvi2k2/assets/blob/main/Screenshot%202021-10-17%20055802.png)
 
